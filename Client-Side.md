@@ -1,8 +1,8 @@
-## *    Installation- IDE -> VSCode, Git or Git-bash     
-## *    HTML5(new controls, forms)
-## *    CSS3 (basics, selectors, responsive)
-## *    Bootstrap
-## *    JavaScript ES6 
+### ##    Installation- IDE -> VSCode, Git or Git-bash     
+### ##    HTML5(new controls, forms)
+### ##    CSS3 (basics, selectors, responsive)
+### ##    Bootstrap
+### ##    JavaScript ES6 
 * overview, JSON overview,
 * Events and Listeners
 * Bubbling and Capturing
