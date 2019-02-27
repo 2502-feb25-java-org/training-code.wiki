@@ -1,8 +1,8 @@
-### ##    Installation- IDE -> VSCode, Git or Git-bash     
-### ##    HTML5(new controls, forms)
-### ##    CSS3 (basics, selectors, responsive)
-### ##    Bootstrap
-### ##    JavaScript ES6 
+###    Installation- IDE -> VSCode, Git or Git-bash     
+###    HTML5(new controls, forms)
+###    CSS3 (basics, selectors, responsive)
+###    Bootstrap
+###    JavaScript ES6 
 * overview, JSON overview,
 * Events and Listeners
 * Bubbling and Capturing
@@ -15,11 +15,9 @@
 * Cancelling-Events
 * Intro AJAX
 * workflow
-***
-
- JSON with AJAX
- SDLC Agile/Scrum
- XML
- XML schema and DTD
- Well formed vs valid XML 
-XML namespaces
+*  JSON with AJAX
+### SDLC Agile/Scrum
+### XML
+* XML schema and DTD
+* Well formed vs valid XML 
+* XML namespaces
